@@ -2,7 +2,7 @@
 extends: default
 
 ignore: |
-  .github/scripts/node_modules/
+  .ci/scripts/node_modules/
   environments/flux-system/gotk-components.yaml
 
 rules:

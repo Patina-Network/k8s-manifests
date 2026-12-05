@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 
-const OWNERS_FILE_PATH = path.join(import.meta.dir, "../../../OWNERS.yaml");
+const OWNERS_FILE_PATH = path.join(import.meta.dir, "../../../../.github/OWNERS.yaml");
 
 type OwnersFile = Record<string, string[]>;
 

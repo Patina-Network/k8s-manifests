@@ -32,6 +32,7 @@ jobs:
       - name: Setup pipeline
         uses: tahminator/pipeline/actions/setup@a424f92d486342e1255fcdf377a7569eb230aabe # 1.0.97
         with:
+          GITHUB_SCRIPTS_DIR: ./.ci/scripts
           LINT_CI: true
           INSTALL_JUST: true
           SECRETS: ${{ toJSON(secrets) }}
@@ -55,6 +56,7 @@ jobs:
       - name: Setup pipeline
         uses: tahminator/pipeline/actions/setup@a424f92d486342e1255fcdf377a7569eb230aabe # 1.0.97
         with:
+          GITHUB_SCRIPTS_DIR: ./.ci/scripts
           LINT_CI: true
           INSTALL_JUST: true
           INSTALL_KUSTOMIZE: true
@@ -65,6 +67,6 @@ jobs:
 
       - name: Validate manifests & comment rendered diff
         run: |
-          bun run .github/scripts/src/validate-manifests/index.ts \
+          bun run .ci/scripts/src/validate-manifests/index.ts \
                 --baseSha="${{ github.event.pull_request.base.sha }}" \
                 --prNumber="${{ github.event.pull_request.number }}"

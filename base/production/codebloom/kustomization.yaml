@@ -18,7 +18,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/codebloom-arm
-    newTag: "2e39761"
+    newTag: 5dc10a9
 
 replacements:
   - source:

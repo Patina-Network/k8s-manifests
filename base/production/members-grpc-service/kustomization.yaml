@@ -14,7 +14,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/members-grpc-service-arm
-    newTag: 1.0.18
+    newTag: 1.0.19
 
 replacements:
   - source:

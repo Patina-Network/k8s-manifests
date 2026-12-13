@@ -11,7 +11,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/codebloom-standup-bot-arm
-    newTag: 3071abb
+    newTag: "6942474"
 
 replacements:
   - source:

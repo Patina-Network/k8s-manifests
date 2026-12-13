@@ -18,7 +18,7 @@ commonLabels:
   environment: staging
 images:
   - name: patinanetwork/codebloom-arm
-    newTag: staging-00dbcf0 # update me to change version
+    newTag: staging-c665ea8 # update me to change version
 
 replacements:
   - source:

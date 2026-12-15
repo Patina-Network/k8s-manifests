@@ -26,6 +26,13 @@ spec:
         existingSecret: grafana-secrets
         userKey: ADMIN_USER
         passwordKey: ADMIN_PASSWORD
+
+      # grafana has no pvc, so plugins installed via the ui are lost on pod restart.
+      # declare them here so they get installed on every startup.
+      # TODO: persist plugins in a pvc or the db long term
+      plugins:
+        - grafana-github-datasource
+
       additionalDataSources:
         - name: Loki
           type: loki

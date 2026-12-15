@@ -26,6 +26,10 @@ spec:
         existingSecret: grafana-secrets
         userKey: ADMIN_USER
         passwordKey: ADMIN_PASSWORD
+
+      plugins:
+        - grafana-github-datasource
+
       additionalDataSources:
         - name: Loki
           type: loki

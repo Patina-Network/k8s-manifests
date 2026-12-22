@@ -12,7 +12,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/codebloom-leetcode-auth-service-arm
-    newTag: 9ff73af
+    newTag: d2e1fdc
 
 replacements:
   - source:

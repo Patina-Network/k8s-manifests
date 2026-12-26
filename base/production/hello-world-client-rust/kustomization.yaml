@@ -12,7 +12,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/hello-world-client-rust-arm
-    newTag: 1.0.1
+    newTag: 1.0.7
 
 replacements:
   - source:

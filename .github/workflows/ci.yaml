@@ -15,7 +15,7 @@ concurrency:
 jobs:
   determineVersionOnlyStagingPR:
     name: Check if PR is only bumping a staging version & prompt for /merge if it is
-    runs-on: ubuntu-26.04
+    runs-on: ${{ vars.UBUNTU_RUNNER }}
 
     permissions:
       pull-requests: write
@@ -45,7 +45,7 @@ jobs:
 
   lintManifests:
     name: Lint & validate Kubernetes manifests
-    runs-on: ubuntu-26.04
+    runs-on: ${{ vars.UBUNTU_RUNNER }}
 
     if: github.event_name == 'pull_request'
 

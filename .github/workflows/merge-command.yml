@@ -30,7 +30,7 @@ permissions:
 jobs:
   getPR:
     name: Get PR head & base SHA
-    runs-on: ubuntu-26.04
+    runs-on: ${{ vars.UBUNTU_RUNNER }}
 
     outputs:
       base: ${{ steps.pr.outputs.base }}
@@ -59,7 +59,7 @@ jobs:
 
   merge:
     name: Merge PR if eligible
-    runs-on: ubuntu-26.04
+    runs-on: ${{ vars.UBUNTU_RUNNER }}
     needs: getPR
     steps:
       - name: Checkout Repository

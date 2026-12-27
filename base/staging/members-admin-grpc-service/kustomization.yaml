@@ -12,7 +12,7 @@ commonLabels:
   environment: staging
 images:
   - name: patinanetwork/members-grpc-service-arm
-    newTag: staging-b75b659d
+    newTag: staging-c8ec97e9
 
 replacements:
   - source:

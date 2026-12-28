@@ -13,7 +13,7 @@ commonLabels:
   environment: staging
 images:
   - name: patinanetwork/members-admin-dashboard-arm
-    newTag: staging-768aaac
+    newTag: staging-02633dc
 
 replacements:
   - source:

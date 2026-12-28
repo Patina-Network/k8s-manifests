@@ -12,7 +12,7 @@ commonLabels:
   environment: production
 images:
   - name: patinanetwork/docs-arm
-    newTag: 1.0.34
+    newTag: 1.0.35
 
 replacements:
   - source:

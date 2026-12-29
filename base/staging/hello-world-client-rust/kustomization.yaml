@@ -12,7 +12,7 @@ commonLabels:
   environment: staging
 images:
   - name: patinanetwork/hello-world-client-rust-arm
-    newTag: staging-15c9f9e
+    newTag: staging-9ee5be8
 
 replacements:
   - source:

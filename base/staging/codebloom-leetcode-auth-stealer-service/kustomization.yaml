@@ -13,7 +13,7 @@ commonLabels:
   environment: staging
 images:
   - name: patinanetwork/codebloom-leetcode-auth-stealer-service-arm
-    newTag: staging-58278bc
+    newTag: staging-aadfc01
 
 replacements:
   - source:

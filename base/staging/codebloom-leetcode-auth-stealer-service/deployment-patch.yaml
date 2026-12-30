@@ -19,7 +19,7 @@ spec:
               value: "true"
             # uncomment if you want to be able to port-forward 5900
             # and attach a display to browser
-            # - name: DISABLE_VIRTUAL
-            #   value: "true"
+            - name: DISABLE_VIRTUAL
+              value: "true"
             - name: ENVIRONMENT
               value: staging

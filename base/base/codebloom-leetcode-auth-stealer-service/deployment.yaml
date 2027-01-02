@@ -32,7 +32,7 @@ spec:
             type: CharDevice
       initContainers:
         - name: gluetun
-          image: qmcgaw/gluetun:v3.41.3
+          image: qmcgaw/gluetun:v3.41.4
           restartPolicy: Always
           securityContext:
             runAsNonRoot: false
